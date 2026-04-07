@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bobbihwwtg6kq"]
+
+[ext_resource type="PackedScene" uid="uid://ckpaehdgr7xap" path="res://godot/Player.tscn" id="1_5s166"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_5s166"]
+
+[node name="main" type="Node2D" unique_id=1434848833]
+
+[node name="Player" parent="." unique_id=1011172479 instance=ExtResource("1_5s166")]
+position = Vector2(287.99997, 364.99994)
+scale = Vector2(0.17, 0.17)
+walk_speed = 137.4
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1602001845]
+position = Vector2(357, 507)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1721889359]
+shape = SubResource("WorldBoundaryShape2D_5s166")
